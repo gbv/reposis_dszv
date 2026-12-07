@@ -14,7 +14,7 @@
       <meta name="description" content="Browse DDC"/>
     </head>
   </section>
-  <section i18n="browse.ddc" xml:lang="all">
+  <section i18n="dszv.browse.ddc.title" xml:lang="all">
 
     <div class="row">
       <div class="col-md-8" lang="de">
