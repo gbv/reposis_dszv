@@ -18,6 +18,8 @@
 
   <!-- ========== Admin: Modifications ========== -->
   <xed:modify ref="admin.fields">
+    <xed:include ref="openAIRE" before="project.repeated" />
+    <xed:remove ref="project.repeated" />
     <xed:include ref="name.extended.repeated" before="name.extended.full.repeated" />
     <xed:include ref="geographic.complex" before="geographicAndCartographics" />
     <xed:include ref="cartographics" before="geographicAndCartographics" />
@@ -117,6 +119,8 @@
   </xed:modify>
 
   <xed:modify ref="genres.research_data">
+    <xed:include ref="openAIRE" before="project.repeated" />
+    <xed:remove ref="project.repeated" />
     <xed:include ref="ddc" before="sdnb.repeat" />
     <xed:remove ref="sdnb.repeat" />
     <xed:remove ref="access" />
