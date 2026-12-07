@@ -6,10 +6,10 @@
     xsi:schemaLocation="http://www.openarchives.org/OAI/1.1/eprints http://www.openarchives.org/OAI/1.1/eprints.xsd">
     <content>
       <text>
-        This repository holds Open Access publications, research data, electronic thesis and dissertations, and Open
-        Educational Resources.
+        The document server of the German Study Center in Venice (DSZV) provides the electronic publication of
+        scholarly works by researchers affiliated with the DSZV and by experts on the culture and history of Venice.
       </text>
-      <URL>https://repository.dszv.it</URL>
+      <URL>https://repository.dszv.it/content/publish/guidelines.xml</URL>
     </content>
     <metadataPolicy>
       <text>
@@ -27,8 +27,8 @@
     </dataPolicy>
     <submissionPolicy>
       <text>
-        This repository is intended to hold Open Access publications, research data, electronic thesis and
-        dissertations, and Open Educational Resources.
+        Researchers affiliated with the DSZV and experts on Venice may submit scholarly documents. Submissions are
+        subject to the contract terms of the document server.
       </text>
       <URL>https://repository.dszv.it/content/publish/contract.xml</URL>
     </submissionPolicy>
