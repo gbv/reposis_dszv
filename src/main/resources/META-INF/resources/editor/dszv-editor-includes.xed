@@ -2,7 +2,9 @@
 <xed:template xmlns:mir="http://www.mycore.de/mir" xmlns:xed="http://www.mycore.de/xeditor">
 
   <xed:template id="ddc">
-    <xed:bind xpath="mods:classification[@authority='ddc'][@displayLabel='ddc']">
+    <xed:bind
+      xpath="mods:classification[@authority='ddc'][@displayLabel='ddc']"
+      initially="{$DSZV.Editor.DDC.Default}">
       <div class="mir-form-group row required {$xed-validation-marker}">
         <label class="col-md-3 col-form-label text-end form-label">
           <xed:include uri="classification:editor[Text]:0:children:DDC" />
