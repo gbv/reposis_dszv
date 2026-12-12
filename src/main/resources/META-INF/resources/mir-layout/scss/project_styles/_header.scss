@@ -9,10 +9,24 @@
 // No media query since the xxl breakpoint has no upper bound on its width
 
 
+  #header_box {
+    position: relative;
+    justify-content: center;
+  }
+
+  #options_nav_box {
+    position: absolute;
+    top: 0;
+    right: calc(var(--bs-gutter-x) * .5);
+  }
+
   .project-logo {
     &__box {
       display: flex;
+      max-width: 100%;
+      padding-top: 1rem;
       .dszv-logo {
+        flex-shrink: 0;
         width: 200px;
         margin-right: 1rem;
       }
@@ -21,8 +35,10 @@
       display: flex;
       flex-direction: column;
       justify-content: center;
+      min-width: 0;
       img {
         width: 350px;
+        max-width: 100%;
         margin-left: .25rem;
       }
       .project-logo__title {
@@ -66,9 +82,35 @@
 // Small devices (landscape phones, less than 768px)
 @include media-breakpoint-down(md) {
   // sm and lower
+  .project-logo {
+    &__box .dszv-logo {
+      width: 130px;
+    }
+    &__slogan {
+      img {
+        width: 240px;
+      }
+      .project-logo__title {
+        font-size: 1.5rem;
+      }
+    }
+  }
 }
 
 // X-Small devices (portrait phones, less than 576px)
 @include media-breakpoint-down(sm) {
   // xs
+  .project-logo {
+    &__box {
+      padding-top: 1.75rem;
+      .dszv-logo {
+        width: 90px;
+        margin-right: .5rem;
+      }
+    }
+    &__slogan .project-logo__title {
+      font-size: 1.25rem;
+      letter-spacing: .0625rem;
+    }
+  }
 }
