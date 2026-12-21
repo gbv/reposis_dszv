@@ -3,7 +3,7 @@
 [MIR](https://github.com/MyCoRe-Org/mir) plugin with project-specific customizations
 for the document server of the German Study Center in Venice (DSZV).
 
-Compatible with **MIR 2025.06.x**.
+Compatible with **MIR 2025.12.x**.
 
 ## Installation
 
